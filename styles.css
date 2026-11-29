@@ -2330,34 +2330,6 @@
     transition: transform 0.4s ease;
 }
 
-/* CAPA gris*/
-
-.motor-overlay {
-    position: absolute;
-
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 100%;
-
-    background: rgba(20, 20, 20, 0.8);
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    color: white;
-
-    font-family: Arial, sans-serif;
-    font-size: 25px;
-    font-weight: 600;
-
-    opacity: 0;
-
-    transition: opacity 0.3s ease;
-      pointer-events: none;
-}
 
 
 /* AL PASAR EL CURSOR */
@@ -2370,7 +2342,7 @@
 /* PEQUEÑO ZOOM */
 
 .motor-photo:hover img {
-    transform: scale(1.04);
+    transform: scale(1.08);
 }
 
 
