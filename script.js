@@ -178,20 +178,14 @@ document.addEventListener("DOMContentLoaded", function () {
   video mercedes actualizacion
 ========================== */
 
-
 <script>
 document.addEventListener("DOMContentLoaded", () => {
 
-    const desktopVideo = document.querySelector(".art-hero-desktop");
-    const mobileVideo = document.querySelector(".art-hero-mobile");
+    const desktop = document.querySelector(".art-hero-desktop");
+    const mobile = document.querySelector(".art-hero-mobile");
 
-    if (desktopVideo) {
-        desktopVideo.playbackRate = 0.8;
-    }
-
-    if (mobileVideo) {
-        mobileVideo.playbackRate = 1;
-    }
+    if (desktop) desktop.playbackRate = 0.8;
+    if (mobile) mobile.playbackRate = 1;
 
 });
 </script>
