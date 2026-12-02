@@ -122,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* ==========================
   velocidad video mercedes 
-========================== */
+========================== 
 
 const video = document.querySelector(".art-hero-video");
 
@@ -131,7 +131,7 @@ video.playbackRate = 0.7;
 
 window.addEventListener("scroll", revealOnScroll);
 revealOnScroll();
-
+*/
 /* ==========================
   nieve
 ==========================
@@ -173,3 +173,25 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script> */
 
+
+/* ==========================
+  video mercedes actualizacion
+========================== */
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const desktopVideo = document.querySelector(".art-hero-desktop");
+    const mobileVideo = document.querySelector(".art-hero-mobile");
+
+    if (desktopVideo) {
+        desktopVideo.playbackRate = 0.8;
+    }
+
+    if (mobileVideo) {
+        mobileVideo.playbackRate = 1;
+    }
+
+});
+</script>
