@@ -3,6 +3,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const menu = document.getElementById("menu-toggle");
     const nav = document.getElementById("nav-menu");
 
+    if (!menu || !nav) return;
+
     menu.addEventListener("click", function () {
 
         nav.classList.toggle("active");
@@ -15,6 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
+});
     // Cerrar el menú al seleccionar una opción
     document.querySelectorAll(".nav-menu a").forEach(link => {
         link.addEventListener("click", function () {
