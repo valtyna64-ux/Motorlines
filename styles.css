@@ -3335,7 +3335,7 @@
 
 
 /nueva version video principal/
-/* CONTENEDOR PRINCIPAL */
+/* CONTENEDOR */
 .art-hero {
     position: relative;
     width: 100%;
@@ -3343,34 +3343,33 @@
     overflow: hidden;
 }
 
-/* VIDEO GENERAL */
-.art-hero video {
+/* VIDEO ORDENADOR */
+.art-hero-desktop {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* ORDENADOR: MOSTRAR */
-.art-hero-desktop {
-    display: block;
-}
-
+/* VIDEO MÓVIL OCULTO */
 .art-hero-mobile {
     display: none;
 }
 
-/* CELULAR: CAMBIAR VIDEO */
+/* CELULAR */
 @media screen and (max-width: 768px) {
 
     .art-hero {
         height: 75vh;
     }
 
-    .art-hero-desktop {
+    /* OCULTAR COMPLETAMENTE EL VIDEO DE PC */
+    .art-hero video.art-hero-desktop {
         display: none !important;
     }
 
-    .art-hero-mobile {
+    /* MOSTRAR SOLAMENTE EL VIDEO MÓVIL */
+    .art-hero video.art-hero-mobile {
         display: block !important;
         width: 100%;
         height: 100%;
