@@ -2256,60 +2256,7 @@
 
 
 
-/* ===========================
-   VIDEO PRINCIPAL monitor
-=========================== */
 
-.art-hero {
-    width: 100%;
-    height: 75vh;
-    overflow: hidden;
-}
-
-.art-hero-video {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-}
-
-
-/* ===========================
-   VIDEO PRINCIPAL monitor prueba tamaño monitor
-=========================== */
-
-@media (min-width: 769px) {
-
-    .art-hero {
-        height: 85vh;
-    }
-
-    .art-hero-video {
-        object-position: center bottom;
-    }
-
-}
-
-/* ===========================
-   VIDEO PRINCIPAL CELULAR
-=========================== */
-
-@media (max-width: 768px) {
-
-    .art-hero {
-        width: 100%;
-        height: auto;
-        overflow: hidden;
-    }
-
-    .art-hero-video {
-        width: 100%;
-        height: auto;
-        display: block;
-        object-fit: contain;
-    }
-
-}
 
 /* =================================
    MOTORSHOOTING PH HTML
