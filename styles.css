@@ -3420,15 +3420,9 @@
     }
 }
 
+/* BARRA ROJA MOTORLINES navida arreglo de espacio */
 
 
-/* AJUSTE DE ESPACIO ENTRE TICKER Y NAVBAR */
-
-.motorlines-ticker {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.navbar {
-    margin-top: 0 !important;
+.motorlines-ticker + .navbar {
+    margin-top: -20px !important;
 }
