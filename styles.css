@@ -3419,3 +3419,16 @@
         transform: translateX(-50%);
     }
 }
+
+
+
+/* AJUSTE DE ESPACIO ENTRE TICKER Y NAVBAR */
+
+.motorlines-ticker {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.navbar {
+    margin-top: 0 !important;
+}
