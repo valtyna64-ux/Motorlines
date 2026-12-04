@@ -3432,15 +3432,16 @@
 
 /* ==========================================
    MOTORLINES - MOTORFEED
+   COLLAGE 2 ARRIBA + 3 ABAJO
 ========================================== */
 
 .motorfeed {
     width: 100%;
     max-width: 1600px;
     margin: 0 auto;
-    padding: 80px 5%;
-    background: #ffffff;
-    color: #111111;
+    padding: 65px 5%;
+    background: #fff;
+    color: #111;
     box-sizing: border-box;
 }
 
@@ -3450,7 +3451,7 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 28px;
+    margin-bottom: 25px;
     gap: 20px;
 }
 
@@ -3459,7 +3460,7 @@
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 3px;
-    color: #777777;
+    color: #777;
     margin-bottom: 8px;
 }
 
@@ -3478,17 +3479,17 @@
 .motorfeed-title p {
     font-size: 10px;
     letter-spacing: 2px;
-    color: #777777;
+    color: #777;
     margin-top: 12px;
 }
 
-/* INSTAGRAM LINK */
+/* INSTAGRAM */
 
 .motorfeed-instagram {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #111111;
+    color: #111;
     text-decoration: none;
     font-size: 10px;
     font-weight: 700;
@@ -3498,50 +3499,110 @@
     transition: color .3s ease;
 }
 
-.motorfeed-instagram i {
-    font-size: 15px;
-}
-
 .motorfeed-instagram:hover {
     color: #5DADE2;
 }
 
 /* COLLAGE */
 
-/* ==========================================
-   MOTORFEED - COLLAGE 2 + 3
-========================================== */
-
-
-/* MOTORFEED - COLLAGE 2 + 3 */
-
-
 .motorfeed-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: 550px 400px;
+    grid-template-rows: 340px 230px;
     gap: 9px;
     width: 100%;
 }
 
+/* DOS FOTOS SUPERIORES */
+
+.motorfeed-item:nth-child(1),
+.motorfeed-item:nth-child(2) {
+    grid-column: span 3;
+}
+
+/* TRES FOTOS INFERIORES */
+
+.motorfeed-item:nth-child(3),
+.motorfeed-item:nth-child(4),
+.motorfeed-item:nth-child(5) {
+    grid-column: span 2;
+}
+
+/* IMÁGENES */
+
+.motorfeed-item {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    background: #eee;
+}
+
+.motorfeed-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .6s ease;
+}
+
+.motorfeed-item:hover img {
+    transform: scale(1.04);
+}
+
 /* TABLET */
+
 @media (max-width: 900px) {
+    .motorfeed {
+        padding: 55px 4%;
+    }
+
     .motorfeed-grid {
-        grid-template-rows: 430px 320px;
+        grid-template-rows: 280px 200px;
+        gap: 7px;
     }
 }
 
 /* MÓVIL */
+
 @media (max-width: 600px) {
+    .motorfeed {
+        padding: 45px 15px;
+    }
+
+    .motorfeed-header {
+        margin-bottom: 20px;
+    }
+
+    .motorfeed-title h2 {
+        font-size: 35px;
+    }
+
+    .motorfeed-title p {
+        font-size: 8px;
+    }
+
+    .motorfeed-instagram {
+        font-size: 0;
+    }
+
+    .motorfeed-instagram i {
+        font-size: 18px;
+    }
+
     .motorfeed-grid {
-        grid-template-rows: 320px 220px;
+        grid-template-rows: 230px 155px;
         gap: 6px;
     }
 }
 
 /* MÓVILES PEQUEÑOS */
+
 @media (max-width: 380px) {
     .motorfeed-grid {
-        grid-template-rows: 290px 190px;
+        grid-template-rows: 200px 135px;
     }
 }
+
