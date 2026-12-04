@@ -3435,6 +3435,11 @@
    COLLAGE 2 ARRIBA + 3 ABAJO
 ========================================== */
 
+/* ==========================================
+   MOTORLINES - MOTORFEED
+   DOS IMÁGENES GRANDES
+========================================== */
+
 .motorfeed {
     width: 100%;
     max-width: 1600px;
@@ -3451,7 +3456,7 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
     gap: 20px;
 }
 
@@ -3483,7 +3488,7 @@
     margin-top: 12px;
 }
 
-/* INSTAGRAM */
+/* ENLACE INSTAGRAM */
 
 .motorfeed-instagram {
     display: flex;
@@ -3503,86 +3508,57 @@
     color: #5DADE2;
 }
 
-/* COLLAGE */
+/* DOS IMÁGENES */
 
 .motorfeed-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: 340px 230px;
-    gap: 9px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
     width: 100%;
 }
-
-/* DOS FOTOS SUPERIORES */
-
-.motorfeed-item:nth-child(1),
-.motorfeed-item:nth-child(2) {
-    grid-column: span 3;
-}
-
-/* TRES FOTOS INFERIORES */
-
-.motorfeed-item:nth-child(3),
-.motorfeed-item:nth-child(4),
-.motorfeed-item:nth-child(5) {
-    grid-column: span 2;
-}
-
-/* IMÁGENES MOTORFEED */
 
 .motorfeed-item {
     display: block;
-    overflow: hidden;
     width: 100%;
-    height: 100%;
+    overflow: hidden;
     background: #f5f5f5;
 }
 
 .motorfeed-item img {
     display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: contain;
-    object-position: center;
     transition: transform .5s ease;
 }
 
-/* FOTOGRAFÍAS SUPERIORES */
-
-.motorfeed-item:nth-child(1) img,
-.motorfeed-item:nth-child(2) img {
-    object-fit: contain;
-}
-
-/* FOTOGRAFÍAS INFERIORES */
-
-.motorfeed-item:nth-child(3) img,
-.motorfeed-item:nth-child(4) img,
-.motorfeed-item:nth-child(5) img {
-    object-fit: cover;
+.motorfeed-item:hover img {
+    transform: scale(1.02);
 }
 
 /* TABLET */
 
 @media (max-width: 900px) {
+
     .motorfeed {
         padding: 55px 4%;
     }
 
     .motorfeed-grid {
-        grid-template-rows: 280px 200px;
-        gap: 7px;
+        gap: 10px;
     }
 }
 
 /* MÓVIL */
 
 @media (max-width: 600px) {
+
     .motorfeed {
         padding: 45px 15px;
     }
 
     .motorfeed-header {
+        align-items: flex-end;
         margin-bottom: 20px;
     }
 
@@ -3596,6 +3572,7 @@
 
     .motorfeed-instagram {
         font-size: 0;
+        gap: 0;
     }
 
     .motorfeed-instagram i {
@@ -3603,16 +3580,7 @@
     }
 
     .motorfeed-grid {
-        grid-template-rows: 230px 155px;
-        gap: 6px;
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 }
-
-/* MÓVILES PEQUEÑOS */
-
-@media (max-width: 380px) {
-    .motorfeed-grid {
-        grid-template-rows: 200px 135px;
-    }
-}
-
