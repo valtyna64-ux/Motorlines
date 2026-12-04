@@ -3512,10 +3512,13 @@
    MOTORFEED - COLLAGE 2 + 3
 ========================================== */
 
+
+/* MOTORFEED - COLLAGE 2 + 3 */
+
 .motorfeed-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: 300px 210px;
+    grid-template-rows: 420px 300px;
     gap: 9px;
     width: 100%;
 }
@@ -3524,9 +3527,9 @@
     display: block;
     position: relative;
     overflow: hidden;
-    background: #eeeeee;
     width: 100%;
     height: 100%;
+    background: #eeeeee;
 }
 
 .motorfeed-item:nth-child(1),
@@ -3557,8 +3560,7 @@
 
 @media (max-width: 900px) {
     .motorfeed-grid {
-        grid-template-rows: 230px 170px;
-        gap: 7px;
+        grid-template-rows: 340px 240px;
     }
 }
 
@@ -3566,8 +3568,7 @@
 
 @media (max-width: 600px) {
     .motorfeed-grid {
-        grid-template-columns: repeat(6, 1fr);
-        grid-template-rows: 180px 125px;
+        grid-template-rows: 260px 180px;
         gap: 6px;
     }
 }
@@ -3576,6 +3577,6 @@
 
 @media (max-width: 380px) {
     .motorfeed-grid {
-        grid-template-rows: 150px 105px;
+        grid-template-rows: 230px 155px;
     }
 }
