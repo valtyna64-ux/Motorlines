@@ -3515,68 +3515,33 @@
 
 /* MOTORFEED - COLLAGE 2 + 3 */
 
+
 .motorfeed-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: 420px 300px;
+    grid-template-rows: 550px 400px;
     gap: 9px;
     width: 100%;
 }
 
-.motorfeed-item {
-    display: block;
-    position: relative;
-    overflow: hidden;
-    width: 100%;
-    height: 100%;
-    background: #eeeeee;
-}
-
-.motorfeed-item:nth-child(1),
-.motorfeed-item:nth-child(2) {
-    grid-column: span 3;
-}
-
-.motorfeed-item:nth-child(3),
-.motorfeed-item:nth-child(4),
-.motorfeed-item:nth-child(5) {
-    grid-column: span 2;
-}
-
-.motorfeed-item img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    transition: transform .6s ease;
-}
-
-.motorfeed-item:hover img {
-    transform: scale(1.05);
-}
-
 /* TABLET */
-
 @media (max-width: 900px) {
     .motorfeed-grid {
-        grid-template-rows: 340px 240px;
+        grid-template-rows: 430px 320px;
     }
 }
 
 /* MÓVIL */
-
 @media (max-width: 600px) {
     .motorfeed-grid {
-        grid-template-rows: 260px 180px;
+        grid-template-rows: 320px 220px;
         gap: 6px;
     }
 }
 
 /* MÓVILES PEQUEÑOS */
-
 @media (max-width: 380px) {
     .motorfeed-grid {
-        grid-template-rows: 230px 155px;
+        grid-template-rows: 290px 190px;
     }
 }
