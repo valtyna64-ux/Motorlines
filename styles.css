@@ -3542,3 +3542,20 @@
         gap: 15px;
     }
 }
+
+
+
+/* BANNER NAVIDAD */
+
+.promo-banner {
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.promo-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
