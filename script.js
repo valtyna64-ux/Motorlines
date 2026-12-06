@@ -199,36 +199,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const snowContainer = document.getElementById("christmas-snow");
+    const snow = document.getElementById("christmas-snow");
 
-    if (!snowContainer) return;
+    if (!snow) return;
 
-    const totalSnowflakes = 65;
+    snow.innerHTML = "";
 
-    for (let i = 0; i < totalSnowflakes; i++) {
+    for (let i = 0; i < 80; i++) {
 
-        const snowflake = document.createElement("span");
+        const flake = document.createElement("span");
 
-        snowflake.classList.add("snowflake");
+        flake.className = "snowflake";
+        flake.textContent = "❄";
 
-        snowflake.innerHTML = "❄";
+        flake.style.left = Math.random() * 100 + "%";
 
-        snowflake.style.left = Math.random() * 100 + "%";
+        flake.style.fontSize =
+            (Math.random() * 10 + 8) + "px";
 
-        snowflake.style.fontSize =
-            (Math.random() * 9 + 5) + "px";
+        flake.style.animationDuration =
+            (Math.random() * 5 + 4) + "s";
 
-        snowflake.style.animationDuration =
-            (Math.random() * 7 + 5) + "s";
+        flake.style.animationDelay =
+            (-Math.random() * 9) + "s";
 
-        snowflake.style.animationDelay =
-            (-Math.random() * 12) + "s";
-
-        snowflake.style.opacity =
-            Math.random() * 0.6 + 0.3;
-
-        snowContainer.appendChild(snowflake);
+        snow.appendChild(flake);
     }
 
 });
-
