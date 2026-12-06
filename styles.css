@@ -266,13 +266,13 @@
 @media screen and (max-width:768px){
 
     .stories{
-        padding: 10px;
+        padding: 10px 0;
     }
 
     .stories-wrapper{
         position: relative;
         overflow: hidden;
-        padding: 0 35px;
+        padding: 0 12px;
         width: 100%;
         box-sizing: border-box;
     }
@@ -281,7 +281,6 @@
         display: flex !important;
         flex-direction: row !important;
         flex-wrap: nowrap !important;
-
         width: 100%;
         gap: 0;
 
@@ -293,7 +292,6 @@
 
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
-
         transform: none !important;
     }
 
@@ -308,16 +306,18 @@
         max-width: 100% !important;
 
         margin: 0;
+        padding: 0;
         box-sizing: border-box;
 
         scroll-snap-align: center;
     }
 
     .story-card img{
+        display: block;
         width: 100%;
         height: auto;
-        display: block;
-        border-radius: 15px;
+        object-fit: contain;
+        border-radius: 10px;
     }
 
     .stories-arrow{
@@ -328,6 +328,8 @@
         width: 100%;
         text-align: center;
     }
+}
+
 }
 /* ===================== */
 /* MERCH SLIDER */
