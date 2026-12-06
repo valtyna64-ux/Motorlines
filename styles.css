@@ -3583,35 +3583,27 @@
 #christmas-snow {
     position: absolute;
     inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
     overflow: hidden;
-    z-index: 5;
+    pointer-events: none;
+    z-index: 10;
 }
 
 .snowflake {
     position: absolute;
-    top: -15px;
-    color: #fff;
-    opacity: 0.9;
-    user-select: none;
-    pointer-events: none;
-
-    animation-name: snow-fall;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-
-    text-shadow: 0 0 5px rgba(255,255,255,0.8);
+    top: -20px;
+    color: white;
+    font-size: 14px;
+    line-height: 1;
+    text-shadow: 0 0 5px white;
+    animation: snowFall linear infinite;
 }
 
-@keyframes snow-fall {
-    0% {
-        transform: translate3d(0, -10px, 0) rotate(0deg);
+@keyframes snowFall {
+    from {
+        transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
-    100% {
-        transform: translate3d(35px, 550px, 0) rotate(360deg);
+    to {
+        transform: translateY(110vh) translateX(35px) rotate(360deg);
     }
 }
-
