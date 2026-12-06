@@ -192,3 +192,43 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 </script>
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const snowContainer = document.getElementById("christmas-snow");
+
+    if (!snowContainer) return;
+
+    const totalSnowflakes = 65;
+
+    for (let i = 0; i < totalSnowflakes; i++) {
+
+        const snowflake = document.createElement("span");
+
+        snowflake.classList.add("snowflake");
+
+        snowflake.innerHTML = "❄";
+
+        snowflake.style.left = Math.random() * 100 + "%";
+
+        snowflake.style.fontSize =
+            (Math.random() * 9 + 5) + "px";
+
+        snowflake.style.animationDuration =
+            (Math.random() * 7 + 5) + "s";
+
+        snowflake.style.animationDelay =
+            (-Math.random() * 12) + "s";
+
+        snowflake.style.opacity =
+            Math.random() * 0.6 + 0.3;
+
+        snowContainer.appendChild(snowflake);
+    }
+
+});
+
