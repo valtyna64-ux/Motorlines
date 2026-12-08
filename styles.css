@@ -4,7 +4,7 @@
 =========================== */
 .logo{
     position: relative !important;
-    top: 5px !important; /* Baja el logo */
+    top: 10px !important; /* Baja el logo */
    left: auto !important;
     right: auto !important;
     transform: none !important;
