@@ -37,13 +37,198 @@
     color:#000000
 }
 
+
+
+/* =====================================
+   MOTORLINES - MENÚ LATERAL
+===================================== */
+
+/* BOTÓN HAMBURGUESA */
+
+.menu-toggle {
+    position: fixed;
+    top: 18px;
+    right: 25px;
+    z-index: 10003;
+
+    font-size: 30px;
+    color: #ffffff;
+    cursor: pointer;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+
+    transition: color 0.3s ease;
+}
+
+.menu-toggle:hover {
+    color: #B9E4FF;
+}
+
+
+/* FONDO OSCURO */
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    opacity: 0;
+    visibility: hidden;
+
+    z-index: 10000;
+
+    transition: opacity 0.4s ease,
+                visibility 0.4s ease;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* MENÚ LATERAL */
+
+.nav-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 380px;
+    max-width: 85%;
+    height: 100vh;
+
+    margin: 0;
+    padding: 110px 45px 40px;
+
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+
+    background: #101820;
+
+    z-index: 10002;
+
+    transform: translateX(100%);
+    visibility: hidden;
+
+    transition: transform 0.45s ease,
+                visibility 0.45s ease;
+
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+/* MENÚ ABIERTO */
+
+.nav-menu.active {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+
+/* ENLACES */
+
+.nav-menu li {
+    width: 100%;
+}
+
+.nav-menu li > a {
+    display: inline-block;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    transition: color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.nav-menu li > a:hover {
+    color: #B9E4FF;
+    transform: translateX(7px);
+}
+
+
+/* SELECTOR DE IDIOMA */
+
+.nav-menu .language {
+    margin-top: 15px;
+    padding-top: 25px;
+
+    border-top: 1px solid #35434e;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.nav-menu .language a {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.nav-menu .language span {
+    color: #64727d;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE - CELULARES */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        top: 14px;
+        right: 18px;
+        font-size: 28px;
+    }
+
+    .nav-menu {
+        width: 320px;
+        max-width: 88%;
+        padding: 100px 30px 35px;
+        gap: 25px;
+    }
+
+    .nav-menu li > a {
+        font-size: 15px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
 /* ===========================
    MENÚ
 =========================== */
 
 /* ===========================
    MENÚ
-=========================== */
+=========================== 
 
 .header{
     width:100%;
@@ -53,7 +238,7 @@
     display:flex;
     justify-content:space-between;
     align-items:center;
-    height:30px;      /* prueba entre 55px y 60px */
+    height:30px;      /* prueba entre 55px y 60px 
     padding:0 20px;
 }
 
@@ -61,17 +246,17 @@
 .menu-toggle{
     margin-left: auto;
     position: relative;
-    top: -50px;   /* Súbelo */
-}
+    top: -50px;   /* Súbelo 
+} */
 
 
 
-/* Cuando está abierto */
+/* Cuando está abierto 
 
 .nav-menu{
     display: none;
     position: absolute;
-    top: 100px;/* pone mas abajo el cuadro de despliegue de menu */
+    top: 100px;/* pone mas abajo el cuadro de despliegue de menu 
     right: 20px;
 
     width: 220px;
@@ -104,7 +289,7 @@
     color: #111;
     font-size: 18px;
     font-weight: 600;
-}
+} 
 
 /* ===========================
    IDIOMA
@@ -145,7 +330,7 @@
         right:20px;
         width:220px;
     }
-}
+} 
 */diseño de ultimas noticias*/ 
 * HOVER */
 .menu li a:hover {
