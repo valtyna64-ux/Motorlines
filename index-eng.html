@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -12,263 +13,219 @@
 </script>
 
 <head>
+    <meta name="application-name" content="Motorlines">
+    <meta name="apple-mobile-web-app-title" content="Motorlines">
 
-<meta name="application-name" content="Motorlines">
-<meta name="apple-mobile-web-app-title" content="Motorlines">
+    <meta property="og:site_name" content="Motorlines">
+    <meta property="og:title" content="Motorlines">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://motorlines.it.com/">
 
-<meta property="og:site_name" content="Motorlines">
-<meta property="og:title" content="Motorlines">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://motorlines.it.com/">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy"
-content="
-default-src 'self';
-img-src 'self' data: https:;
-style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
-font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
-script-src 'self';
-connect-src 'self';
-object-src 'none';
-base-uri 'self';
-form-action 'self';
-frame-ancestors 'none';
-upgrade-insecure-requests;
-">
+    <meta http-equiv="Content-Security-Policy"
+    content="
+    default-src 'self';
+    img-src 'self' data: https:;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    script-src 'self';
+    connect-src 'self';
+    object-src 'none';
+    base-uri 'self';
+    form-action 'self';
+    frame-ancestors 'none';
+    upgrade-insecure-requests;
+    ">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Motorlines | Historias y arte automotriz</title>
+    <title>Motorlines | Stories and Automotive Art</title>
 
-<link rel="icon" href="starwin.ico" type="image/x-icon">
+    <link rel="icon" href="starwin.ico" type="image/x-icon">
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-<link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
 
-<meta name="description"
-content="Real stories, automotive news, car culture, and a passion for engines—all gathered in one place.">
+    <meta name="description" content="Real stories, news, automotive culture, and a passion for engines, all in one place.">
 
-<meta property="og:site_name" content="Motorlines">
-<meta property="og:title" content="Motorlines">
-
-<meta property="og:description"
-content="Real stories, automotive news, car culture, and a passion for engines—all gathered in one place.">
+    <meta property="og:site_name" content="Motorlines">
+    <meta property="og:title" content="Motorlines">
+    <meta property="og:description" content="Real stories, news, automotive culture, and a passion for engines, all in one place.">
 
 </head>
 
+<body>
+
 <!-- WHATSAPP BUTTON -->
-
-<a href="https://wa.me/573162958520"
-class="whatsapp-float"
-target="_blank"
-rel="noopener noreferrer">
-
-<i class="fas fa-comment-dots"></i>
-
+<a href="https://wa.me/573162958520" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fas fa-comment-dots"></i>
 </a>
 
+<!-- EXTERNAL JAVASCRIPT -->
 <script src="script.js"></script>
-
-<body>
+<script src="menu.js" defer></script>
 
 <header class="header">
 
-<nav class="navbar">
+    <!-- CHRISTMAS TICKER -->
+    <div class="motorlines-ticker">
+        <div class="motorlines-ticker-track">
 
-<!-- Logo -->
+            <div class="motorlines-ticker-content">
+                MERRY CHRISTMAS AND HAPPY NEW YEAR ✦
+                MERRY CHRISTMAS & HAPPY NEW YEAR ✦
+                JOYEUX NOËL ET BONNE ANNÉE ✦
+                FROHE WEIHNACHTEN UND EIN GUTES NEUES JAHR ✦
+                BUON NATALE E FELICE ANNO NUOVO ✦
+                FELIZ NATAL E PRÓSPERO ANO NOVO ✦
+                圣诞快乐，新年快乐 ✦
+                С Рождеством и Новым годом ✦
+            </div>
 
-<a href="index-eng.html" class="logo">
-<img src="starwin.ico" alt="Motorlines">
-</a>
+            <div class="motorlines-ticker-content" aria-hidden="true">
+                MERRY CHRISTMAS AND HAPPY NEW YEAR ✦
+                MERRY CHRISTMAS & HAPPY NEW YEAR ✦
+                JOYEUX NOËL ET BONNE ANNÉE ✦
+                FROHE WEIHNACHTEN UND EIN GUTES NEUES JAHR ✦
+                BUON NATALE E FELICE ANNO NUOVO ✦
+                FELIZ NATAL E PRÓSPERO ANO NOVO ✦
+                圣诞快乐，新年快乐 ✦
+                С Рождеством и Новым годом ✦
+            </div>
 
-<!-- Hamburger Menu -->
+        </div>
+    </div>
 
-<div class="menu-toggle" id="menu-toggle">
-☰
-</div>
+    <!-- NAVIGATION MENU -->
+    <nav class="navbar">
 
-<!-- Navigation -->
+        <!-- LOGO -->
+        <a href="index-eng.html" class="logo">
+            <img src="starwin.ico" alt="Motorlines">
+        </a>
 
-<ul class="nav-menu" id="nav-menu">
+        <!-- HAMBURGER BUTTON -->
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
 
-<li><a href="#inicio">Home</a></li>
+        <!-- DARK OVERLAY -->
+        <div class="menu-overlay" id="menu-overlay"></div>
 
-<li><a href="#historias">Stories</a></li>
+        <!-- SIDE MENU -->
+        <ul class="nav-menu" id="nav-menu">
 
-<li><a href="#motorshooting">Galery</a></li>
+            <li><a href="#inicio">Home</a></li>
 
-<li><a href="#merch">Merch</a></li>
+            <li><a href="#historias">Stories</a></li>
 
-<li class="language">
-<a href="index.html">ESP</a>
-<span>|</span>
-<a href="index-eng.html">ENG</a>
-</li>
+            <li><a href="#motorshooting">Motorshooting</a></li>
 
-</ul>
+            <li><a href="#motorfeed">Motorfeed</a></li>
 
-</nav>
+            <li><a href="#merch">Merch</a></li>
+
+            <li class="language">
+                <a href="index.html">ESP</a>
+                <span>|</span>
+                <a href="index-eng.html">ENG</a>
+            </li>
+
+        </ul>
+
+    </nav>
 
 </header>
 
-
+<!-- HERO SECTION -->
 <section class="art-hero">
 
-    <video
-        class="art-hero-video"
-        autoplay
-        muted
-        loop
-        playsinline
-    >
+    <!-- DESKTOP VERSION -->
+    <video class="art-hero-desktop" autoplay muted loop playsinline>
         <source src="videomercedes.mp4" type="video/mp4">
+    </video>
+
+    <!-- MOBILE VERSION -->
+    <video class="art-hero-mobile" autoplay muted loop playsinline>
+        <source src="video2blue.mp4" type="video/mp4">
     </video>
 
 </section>
 
-<!-- Navigation 
-
-    <h2>Sketch Garage</h2>
-
-    <div class="merch-wrapper">
-
-        <div class="merch-slider">
-
-            <div class="shop-card">
-                <img src="d11.jpeg" alt="Custom car illustration">
-            </div>
-
-            <div class="shop-card">
-                <img src="d2.jpeg" alt="Motorlines artwork">
-            </div>
-
-            <div class="shop-card">
-                <img src="d4.jpeg" alt="Custom automotive artwork">
-            </div>
-
-          <div class="shop-card">
-                <img src="ruedah.jpeg" alt="">
-            </div>
-        </div>
-
-    </div>
-
-</section>
--->
-
-
+<!-- STORIES SECTION -->
 <section id="historias" class="stories">
 
     <h2 class="stories-title">Real Stories</h2>
 
     <div class="stories-wrapper">
 
-        <div class="stories-container"> 
+        <div class="stories-container">
 
-
-
-            <!-- Story 6 -->
+            <!-- STORY 6 -->
             <div class="story-card">
-                <a href="h6eng.html">
-                    <img src="portadamaverick.jpeg" alt="Dodge Stratus 1999 Cover">
+                <a href="h6.html">
+                    <img src="portadamaverick.jpeg" alt="Ford Maverick 1969">
                 </a>
-                <span>October 04, 2026</span>
+                <span>October 4, 2026</span>
             </div>
 
-
-            <!-- Story 5 -->
+            <!-- STORY 5 -->
             <div class="story-card">
-                <a href="h5eng.html">
-                    <img src="Dodgestra.jpeg" alt="Dodge Stratus 1999 Cover">
+                <a href="h5.html">
+                    <img src="Dodgestra.jpeg" alt="Dodge Stratus 1999">
                 </a>
                 <span>July 30, 2026</span>
             </div>
-          
-            <!-- Story 4 -->
+
+            <!-- STORY 4 -->
             <div class="story-card">
-                <a href="h4eng.html">
+                <a href="h4.html">
                     <img src="por5.jpeg" alt="">
                 </a>
                 <span>June 1, 2026</span>
             </div>
 
-            <!-- Story 3 -->
+            <!-- STORY 3 -->
             <div class="story-card">
-                <a href="h3eng.html">
+                <a href="h3.html">
                     <img src="por4.jpeg" alt="">
                 </a>
                 <span>May 28, 2026</span>
             </div>
-  
-            <!-- Story 2 -->
+
+            <!-- STORY 2 -->
             <div class="story-card">
-                <a href="h2eng.html">
+                <a href="h2.html">
                     <img src="1331portada.jpeg" alt="">
                 </a>
                 <span>May 25, 2026</span>
             </div>
 
-            <!-- Story 1 -->
+            <!-- STORY 1 -->
             <div class="story-card">
-                <a href="h1eng.html">
-                    <img src="2061portada.jpeg" alt="Peugeot 206 Cover">
+                <a href="h1.html">
+                    <img src="2061portada.jpeg" alt="Peugeot 206">
                 </a>
                 <span>May 21, 2026</span>
             </div>
-          
+
         </div>
+
+        <!-- CAROUSEL DOTS -->
+        <div class="stories-dots"></div>
 
     </div>
 
 </section>
 
-
-          <!-- ==========================
-     HALLOWEEN BANNER
-==========================
-
-<section class="halloween-banner">
-
-    <img src="banhalloween.jpeg" alt="Motorlines Halloween">
-
-</section> -->
-
-<!-- ==========================
-     MOTORSHOOTING
-========================== 
-<section class="motorshooting" id="motorshooting">
-
-    <div class="motorshooting-header">
-       
-        <h2>MOTORSHOOTING</h2>
-        <p>Automotive photography · Cars · Bikes ·</p>
-    </div>
-
-    <a href="motorshootingphen.html" class="motorshooting-banner">
-        <img src="c8.jpeg" alt="Motorshooting">
-        
-        <div class="motorshooting-overlay">
-            <span>EXPLORE</span>
-            <h3>photographs</h3>
-        </div>
-    </a>
-
-</section> -->
-
-
-
-
-          <!-- ==========================
-     MOTORSHOOTING
-========================== --> 
-
+<!-- MOTORSHOOTING SECTION -->
 <section class="motorshooting" id="motorshooting">
 
     <div class="motorshooting-header">
@@ -283,9 +240,9 @@ rel="noopener noreferrer">
         <div class="motorshooting-overlay">
 
             <span>EXPLORE</span>
-            <h3>photographs</h3>
+            <h3>Photography</h3>
 
-            <!-- Instagram del fotógrafo -->
+            <!-- PHOTOGRAPHER'S INSTAGRAM -->
             <div class="motorshooting-instagram">
                 <i class="fa-brands fa-instagram"></i>
                 <span>@384507151qaz</span>
@@ -297,180 +254,264 @@ rel="noopener noreferrer">
 
 </section>
 
+<!-- CHRISTMAS PROMOTIONAL BANNER -->
+<section class="promo-banner">
+    <img src="navi.jpeg" alt="Special Christmas promotion">
+    <div id="christmas-snow"></div>
+</section>
 
+<!-- MOTORFEED SECTION -->
+<section class="motorfeed" id="motorfeed">
 
+    <!-- HEADER -->
+    <div class="motorfeed-header">
 
+        <div class="motorfeed-title">
 
+            <span class="motorfeed-subtitle">
+                INSTAGRAM · MOTORLINES
+            </span>
 
+            <h2>
+                MOTOR<span>FEED.</span>
+            </h2>
 
+            <p>THE AUTOMOTIVE CULTURE IN FRAMES.</p>
 
-  
-
-<!-- ==========================
-
-<!-- ==========================
-        MOTORLINES GALLERY
-========================== 
-
-<section class="ml-gallery">
-
-    <div class="gallery-header">
-
-        <div class="gallery-heading">
-            <span class="gallery-label">MOTORLINES GALLERY</span>
-            <h2>The First Artwork</h2>
         </div>
 
-        <div class="gallery-year">
-            <span>001</span>
-            <small>2025</small>
-        </div>
+        <a href="https://www.instagram.com/motorlinesv/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="motorfeed-instagram">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <span>FOLLOW US ON INSTAGRAM</span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
 
     </div>
 
-    <div class="gallery-content">
+    <!-- PHOTO GRID -->
+    <div class="motorfeed-grid">
 
-         Text 
-        <div class="gallery-text">
+        <a href="https://www.instagram.com/motorlinesv/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="motorfeed-item">
 
-            <h3>Lamborghini Revuelto</h3>
+            <img src="ins1.jpeg" alt="Motorlines Instagram 1">
 
-            <p>
-                An artwork dedicated to my grandfather, with gratitude for his love
-                and for the memories that will stay with me forever. (BULL-EST)
-            </p>
+        </a>
 
-        </div>
+        <a href="https://www.instagram.com/motorlinesv/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="motorfeed-item">
 
-        <!-- Image 
-        <div class="gallery-image">
+            <img src="12.jpeg" alt="Motorlines Instagram 2">
 
-            <img src="bull.jpeg"
-                 alt="Lamborghini Revuelto - The First Artwork">
-
-        </div>
+        </a>
 
     </div>
 
-</section>-->
+</section>
 
+<!-- OFFICIAL MERCH SECTION -->
 <section id="merch" class="merch">
 
     <h2>Official Merch</h2>
 
     <div class="merch-wrapper">
 
-        <!--
-        <button class="arrow merch-left">&#10094;</button>
-        -->
-
         <div class="merch-slider">
 
+            <!-- PRODUCT 1 -->
+            <div class="shop-card">
 
-<!-- PRODUCT -->
-<div class="shop-card">
-    <a href="m1eng.html">
-        <img src="heart488img.jpeg" alt="Heart488 Canvas">
-    </a>
-    <h4>Motorlines</h4>
-    <p>45 × 35 cm Canvas (Heart488)</p>
-    <span>COP $1.200,000</span>
-</div>
+                <a href="m1.html">
+                    <img src="heart488img.jpeg" alt="Heart488 Canvas">
+                </a>
 
-<div class="shop-card">
-    <a href="m2eng.html">
-        <img src="ciao.jpeg" alt="CIAO-JPF40 Canvas">
-    </a>
-    <h4>Motorlines</h4>
-    <p>45 × 35 cm Canvas (CIAO-JPF40)</p>
-    <span>COP $1.200,000</span>
-</div>
+                <h4>Motorlines</h4>
+                <p>45x35cm Canvas (Heart488)</p>
+                <span>COP$1,200,000</span>
 
-<div class="shop-card">
-    <a href="m3eng.html">
-        <img src="hnewy2026.jpeg" alt="HNEWY2026 Canvas">
-    </a>
-    <h4>Motorlines</h4>
-    <p>45 × 35 cm Canvas (HNEWY2026)</p>
-    <span>COP $1.880,000</span>
-</div>
+            </div>
 
-<div class="shop-card">
-    <a href="m4eng.html">
-        <img src="cb.jpeg" alt="488Blue T-Shirt">
-    </a>
-    <h4>Motorlines</h4>
-    <p>488Blue T-Shirt</p>
-    <span>COP $80,000</span>
-</div>
+            <!-- PRODUCT 2 -->
+            <div class="shop-card">
 
-</div>
-</section>
+                <a href="m2.html">
+                    <img src="ciao.jpeg" alt="CIAO-JPF40 Canvas">
+                </a>
 
+                <h4>Motorlines</h4>
+                <p>45x35cm Canvas (CIAO-JPF40)</p>
+                <span>COP$1,200,000</span>
 
-<footer class="footer">
+            </div>
 
-  <!-- SOCIAL MEDIA -->
-  <div class="social-icons">
+            <!-- PRODUCT 3 -->
+            <div class="shop-card">
 
-    <a href="#">
-      <i class="fab fa-facebook-f"></i>
-    </a>
+                <a href="m3.html">
+                    <img src="hnewy2026.jpeg" alt="HNEWY2026 Canvas">
+                </a>
 
-    <a href="https://instagram.com/motorlinesv" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-instagram"></i>
-    </a>
+                <h4>Motorlines</h4>
+                <p>45x35cm Canvas (HNEWY2026)</p>
+                <span>COP$1,800,000</span>
 
-  
-    
-    <a href="https://x.com/motorlinesv" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-x"></i>
-    </a>
+            </div>
 
-    <a href="#">
-      <i class="fab fa-tiktok"></i>
-    </a>
+            <!-- PRODUCT 4 -->
+            <div class="shop-card">
 
-  </div>
+                <a href="m4.html">
+                    <img src="cb.jpeg" alt="488 Blue T-Shirt">
+                </a>
 
-  <!-- LINKS -->
-  <div class="footer-links">
+                <h4>Motorlines</h4>
+                <p>488 Blue T-Shirt</p>
+                <span>COP$100,000</span>
 
-    <a href="#">Contact Us</a>
-    <a href="#">FAQ</a>
-    <a href="#">Shipping</a>
-    <a href="#">Order Tracking</a>
+            </div>
 
-  </div>
+        </div>
 
-  <!-- LINKS -->
-  <div class="footer-links">
-    ...
-  </div>
-
-  <!-- LEGAL INFORMATION -->
-  <div class="footer-bottom">
-
-    <div class="footer-legal">
-      <a href="privacypolicy.html">Privacy Policy</a>
-      <a href="terms-eng.html">Terms & Conditions</a>
-      <a href="cookies-eng.html">Cookie Policy</a>
     </div>
 
-    <p>© 2026 Motorlines. All rights reserved.</p>
+</section>
 
-  </div>
+<!-- FOOTER -->
+<footer class="footer">
+
+    <!-- SOCIAL MEDIA -->
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="https://instagram.com/motorlinesv"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fab fa-instagram"></i>
+
+        </a>
+
+        <a href="https://x.com/motorlinesv"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fab fa-x"></i>
+
+        </a>
+
+        <a href="#">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+    </div>
+
+    <!-- FOOTER LINKS -->
+    <div class="footer-links">
+
+        <a href="#">Contact Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Shipping</a>
+        <a href="#">Order Tracking</a>
+
+    </div>
+
+    <!-- LEGAL INFORMATION -->
+    <div class="footer-bottom">
+
+        <div class="footer-legal">
+
+            <a href="politicayprivacidad.html">Privacy Policy</a>
+            <a href="terminos.html">Terms and Conditions</a>
+            <a href="cookies.html">Cookie Policy</a>
+
+        </div>
+
+        <p>© 2026 Motorlines. All rights reserved.</p>
+
+    </div>
 
 </footer>
 
-<script>
-const menu = document.getElementById("menu-toggle");
-const nav = document.getElementById("nav-menu");
+<!-- MOTORLINES SNOW EFFECT -->
+<style>
+#motorlines-snow {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999999;
+}
 
-menu.addEventListener("click", function () {
-    nav.classList.toggle("active");
+.motor-snowflake {
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    font-size: 15px;
+    text-shadow: 0 0 5px #8ecfff, 0 0 10px white;
+    pointer-events: none;
+    animation: motorSnowFall linear infinite;
+}
+
+@keyframes motorSnowFall {
+    0% {
+        transform: translate3d(0, -30px, 0) rotate(0deg);
+    }
+
+    100% {
+        transform: translate3d(70px, 110vh, 0) rotate(360deg);
+    }
+}
+</style>
+
+<script>
+window.addEventListener("load", function() {
+
+    const container = document.createElement("div");
+    container.id = "motorlines-snow";
+
+    document.body.appendChild(container);
+
+    for (let i = 0; i < 120; i++) {
+
+        const flake = document.createElement("span");
+
+        flake.className = "motor-snowflake";
+        flake.innerHTML = "❄";
+
+        flake.style.left = Math.random() * 100 + "%";
+        flake.style.top = Math.random() * 100 + "vh";
+
+        flake.style.fontSize =
+            (Math.random() * 14 + 6) + "px";
+
+        flake.style.opacity =
+            Math.random() * 0.8 + 0.2;
+
+        flake.style.animationDuration =
+            (Math.random() * 8 + 6) + "s";
+
+        container.appendChild(flake);
+    }
+
 });
 </script>
 
 </body>
 </html>
+
