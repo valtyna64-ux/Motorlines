@@ -1,3 +1,62 @@
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const navMenu = document.getElementById("nav-menu");
+    const menuOverlay = document.getElementById("menu-overlay");
+
+    if (!menuToggle || !navMenu || !menuOverlay) return;
+
+    function openMenu() {
+        navMenu.classList.add("active");
+        menuOverlay.classList.add("active");
+        menuToggle.innerHTML = "✕";
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeMenu() {
+        navMenu.classList.remove("active");
+        menuOverlay.classList.remove("active");
+        menuToggle.innerHTML = "☰";
+        document.body.style.overflow = "";
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        if (navMenu.classList.contains("active")) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
+
+    });
+
+    // Cerrar al hacer clic fuera del menú
+    menuOverlay.addEventListener("click", closeMenu);
+
+    // Cerrar al seleccionar una opción
+    navMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    // Cerrar con la tecla ESC
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+    });
+
+});
+
+
+
+
+
+
+
+
+
+/* anteriot nav hamburguesa 
 document.addEventListener("DOMContentLoaded", function () {
 
     const menu = document.getElementById("menu-toggle");
@@ -15,7 +74,7 @@ document.addEventListener("DOMContentLoaded", function () {
             menu.innerHTML = "☰";
         }
 
-    });
+    });*/
 
 });
     // Cerrar el menú al seleccionar una opción
