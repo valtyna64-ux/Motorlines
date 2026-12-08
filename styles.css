@@ -48,11 +48,11 @@
 .menu-toggle {
     position: fixed;
     top: 25px;
-    right: 25px;
+    right: 35px;
     z-index: 10003;
 
     font-size: 30px;
-    color: #ffffff;
+    color: #000000;
     cursor: pointer;
 
     width: 42px;
