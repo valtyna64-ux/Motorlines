@@ -3725,10 +3725,30 @@
 }
 
 @media (max-width: 600px) {
+
+    .motorfeed-header {
+        gap: 8px;
+        align-items: flex-end;
+    }
+
+    .motorfeed-title h2 {
+        font-size: 32px;
+        letter-spacing: -1.5px;
+    }
+
+    .motorfeed-instagram {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+        gap: 5px;
+        white-space: nowrap;
+        margin-right: 5px;
+    }
+
     .motorfeed-grid {
         grid-template-columns: 1fr;
         gap: 15px;
     }
+
 }
 
 
