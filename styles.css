@@ -3742,6 +3742,7 @@
         gap: 5px;
         white-space: nowrap;
         margin-right: 5px;
+       transform: translateX(-20px);
     }
 
     .motorfeed-grid {
