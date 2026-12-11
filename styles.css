@@ -3809,21 +3809,7 @@
     from {
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
-/* ENGLISH INDEX ONLY */
 
-.english-page .logo {
-    top: 10px !important;
-}
-
-.english-page .motorlines-ticker {
-    margin-bottom: 18px !important;
-}
-
-/* ENGLISH INDEX - MOBILE */
-@media (max-width: 768px) {
-    .english-page .logo {
-        top: 10px !important;
-    }
 
     .english-page .motorlines-ticker {
         margin-bottom: 18px !important;
