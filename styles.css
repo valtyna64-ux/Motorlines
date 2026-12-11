@@ -3811,32 +3811,18 @@
     }
 
 
-   /* ===========================
-   ENGLISH PAGE - HAMBURGER POSITION
-=========================== */
+/* ENGLISH INDEX ONLY */
+
+.english-page .logo {
+    top: 20px !important;
+}
 
 .english-page .menu-toggle {
-    top: 55px !important;
+    top: 40px !important;
 }
 
-/* MOBILE */
 @media (max-width: 768px) {
     .english-page .menu-toggle {
-        top: 55px !important;
+        top: 40px !important;
     }
 }
-
-    to {
-        transform: translateY(110vh) translateX(35px) rotate(360deg);
-    }
-}
-
-
-
-/* SPACE BETWEEN CHRISTMAS BANNER AND VIDEO */
-
-.motorlines-ticker {
-    margin-bottom: 18px !important;
-}
-
-
