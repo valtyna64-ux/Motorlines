@@ -3810,6 +3810,22 @@
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
+
+   /* ===========================
+   ENGLISH PAGE - HAMBURGER POSITION
+=========================== */
+
+.english-page .menu-toggle {
+    top: 55px !important;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .english-page .menu-toggle {
+        top: 55px !important;
+    }
+}
+
     to {
         transform: translateY(110vh) translateX(35px) rotate(360deg);
     }
