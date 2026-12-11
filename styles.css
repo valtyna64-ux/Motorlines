@@ -3830,3 +3830,16 @@
         transform: translateY(110vh) translateX(35px) rotate(360deg);
     }
 }
+
+
+
+/* SPACE BETWEEN CHRISTMAS BANNER AND VIDEO */
+
+.motorlines-ticker {
+    margin-bottom: 18px !important;
+}
+
+.hero,
+.art-hero {
+    margin-top: 0 !important;
+}
