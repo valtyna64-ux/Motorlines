@@ -3843,3 +3843,12 @@
 .art-hero {
     margin-top: 0 !important;
 }
+
+/* ENGLISH INDEX ONLY logo  */
+.english-page .logo {
+    top: 20px !important;
+}
+
+.english-page .menu-toggle {
+    top: 55px !important;
+}
