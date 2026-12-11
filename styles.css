@@ -3816,13 +3816,13 @@
 =========================== */
 
 .english-page .menu-toggle {
-    top: 55px !important;
+    top: 45px !important;
 }
 
 /* MOBILE */
 @media (max-width: 768px) {
     .english-page .menu-toggle {
-        top: 55px !important;
+        top: 45px !important;
     }
 }
 
