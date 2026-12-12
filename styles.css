@@ -35,7 +35,7 @@
     font-size:35px;
     cursor:pointer;
     user-select:none;
-    color:#ffffff
+    color:#FFFFFF
 }
 
 
@@ -48,7 +48,7 @@
 
 .menu-toggle {
     position: fixed;
-    top: 85px;
+    top: 95px;
     right: 35px;
     z-index: 10003;
 
