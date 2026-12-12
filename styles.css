@@ -3810,4 +3810,17 @@
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
+
+
+   /* Reduce space between Christmas banner and hero video */
+.motorlines-ticker {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.art-hero {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
    
