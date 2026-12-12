@@ -3811,8 +3811,9 @@
     }
 
 
-   
-/* WHITE SPACE BEFORE THE HERO VIDEO */
-header {
-    margin-bottom: 100px !important;
+
+
+/* Restore spacing below the Christmas ticker */
+.english-page .motorlines-ticker {
+    margin-bottom: 18px !important;
 }
