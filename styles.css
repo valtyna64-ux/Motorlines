@@ -3810,7 +3810,9 @@
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
-/* WHITE SPACE BETWEEN CHRISTMAS BANNER AND VIDEO */
-.art-hero {
-    margin-top: 120px !important;
+
+   
+/* WHITE SPACE BEFORE THE HERO VIDEO */
+header {
+    margin-bottom: 100px !important;
 }
