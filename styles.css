@@ -3810,10 +3810,7 @@
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
-
-
-
-/* Restore spacing below the Christmas ticker */
-.english-page .motorlines-ticker {
+/* WHITE SPACE BEFORE THE HERO VIDEO */
+header {
     margin-bottom: 18px !important;
 }
