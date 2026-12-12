@@ -4,7 +4,7 @@
 =========================== */
 .logo{
     position: relative !important;
-    top: 50px !important; /* Baja el logo */
+    top: 60px !important; /* Baja el logo */
    left: auto !important;
     right: auto !important;
     transform: none !important;
@@ -17,7 +17,7 @@
   
 }
 .logo img{
-    height:50px;
+    height:60px;
     width:auto;
     display:block;
 }
@@ -48,7 +48,7 @@
 
 .menu-toggle {
     position: fixed;
-    top: 45px;
+    top: 60px;
     right: 35px;
     z-index: 10003;
 
