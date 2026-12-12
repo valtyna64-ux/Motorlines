@@ -51,9 +51,9 @@
     top: 45px;
     right: 35px;
     z-index: 10003;
-
+    
     font-size: 30px;
-    color: #000000;
+  color: #FFFFFF !important;
     cursor: pointer;
 
     width: 42px;
