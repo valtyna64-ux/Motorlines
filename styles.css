@@ -3816,3 +3816,10 @@
     padding-top: 0 !important;
     position: relative;
 }
+
+
+
+/* WHITE SPACE ABOVE CHRISTMAS BANNER */
+.motorlines-ticker {
+    margin-top: 60px !important;
+}
