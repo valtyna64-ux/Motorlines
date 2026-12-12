@@ -48,7 +48,7 @@
 
 .menu-toggle {
     position: fixed;
-    top: 5px;
+    top: 35px;
     right: 35px;
     z-index: 10003;
 
@@ -196,7 +196,7 @@
 @media (max-width: 768px) {
 
     .menu-toggle {
-        top: 80px;
+        top: 30px;
         right: 45px;
         font-size: 28px;
     }
