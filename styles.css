@@ -3810,7 +3810,9 @@
         transform: translateY(-20px) translateX(0) rotate(0deg);
     }
 
-/* WHITE SPACE BEFORE THE HERO VIDEO */
-header {
-    margin-bottom: 18px !important;
+/* REMOVE WHITE SPACE ABOVE HERO VIDEO */
+.art-hero {
+    margin-top: -100px !important;
+    padding-top: 0 !important;
+    position: relative;
 }
